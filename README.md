@@ -177,8 +177,8 @@ The framework is maintainable, reusable, and can be further extended with CI/CD 
 
 ## Contact
 
-**Name:** Your Name
+**Name:** Lavanya PM
 
-**GitHub:** https://github.com/yourusername
+**GitHub:** https://github.com/lavanyadevaa-ui/
 
-**Email:** your.email@example.com
+**Email:** lavanyadevaa@gmail.com
